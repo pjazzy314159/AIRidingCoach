@@ -1,0 +1,16 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "USE_LOCAL_DATA": "true",
+    "MODEL_PATH": "inference/model/model_f12_v3.pkl",
+    "FEATURE_COLS_PATH": "inference/model/feature_cols_v3.pkl",
+    "LABEL_ENCODER_PATH": "inference/model/label_encoder_v3.pkl",
+    "BASE_API_URL": "http://localhost:7071/api",
+    "FUNCTION_WARMUP_KEY": "",
+    "FUNCTION_REALTIME_KEY": "",
+    "FUNCTION_BULK_KEY": "",
+    "FUNCTION_STREAM_KEY": ""
+  }
+}
