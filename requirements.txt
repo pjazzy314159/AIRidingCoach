@@ -1,0 +1,56 @@
+# Data processing
+numpy >= 1.24.0
+pandas >= 2.0.0
+openpyxl >= 3.1.5
+
+# Visualization
+matplotlib >= 3.7.0
+seaborn >= 0.12.0
+
+# Configuration
+PyYAML >= 6.0
+
+# Jupiter Notebook
+jupyter >= 1.1.1
+
+# Cloud IngestAPI
+fastapi >= 0.104.0
+uvicorn[standard] >= 0.24.0
+python-multipart >= 0.0.6
+pydantic >=2 .0.0
+
+# Logging and monitoring
+python-json-logger >= 2.0.7
+
+# MLOps
+mlflow>=3.7.0
+
+# Hyperparameter opt
+optuna >= 4.6.0
+
+# ML models
+xgboost >= 3.1.2
+lightgbm >= 4.6.0
+catboost >= 1.2.0
+scikit-learn >= 1.6.1
+
+# Azure
+azure-core >= 1.32.0
+azure-identity >= 1.20.0
+azure-storage-blob >= 12.19.0
+azureml-core >= 1.61.0
+azureml-mlflow >= 1.61.0
+azure-ai-ml >= 1.32.0
+azure-functions >= 1.24.0
+python-dotenv >= 1.0.0
+joblib >= 1.3.0
+
+# Ipykernal
+ipykernel>=6.28.0
+
+# Excel
+openpyxl>=3.1.5
+
+# ONNX
+onnx >= 1.21.0
+onnxruntime >=1.23.2
