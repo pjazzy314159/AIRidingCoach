@@ -35,10 +35,11 @@ curl http://localhost:7071/api/health
 
 | Path | Role |
 |---|---|
-| `data/f12.pkl` | Training data |
+| `data/<secret>.pkl` | Training data |
 | `inference/model/*_v3.pkl` | Model + encoder + features |
-| `inference/test/data/Movella_DOT_*.json` | Streaming tests |
+| `inference/test/data/*.json` | Streaming tests |
 
+*These data belong to LAB UAS and LUT University*
 ---
 
 ## Environment (`.env`)
@@ -48,20 +49,11 @@ curl http://localhost:7071/api/health
 | Variable | Default |
 |---|---|
 | `USE_LOCAL_DATA` | `true` |
-| `LOCAL_F12_PATH` | `data/f12.pkl` |
+| `LOCAL_F12_PATH` | `data/<secret>.pkl` |
 | `MODEL_PATH` / `FEATURE_COLS_PATH` / `LABEL_ENCODER_PATH` | `inference/model/*_v3.pkl` |
 | `BASE_API_URL` | `http://localhost:7071/api` |
 | `FUNCTION_*_KEY` | empty |
 | `AZURE_*` / `DATASTORE_URI` | empty |
-
----
-
-## Pre-publish checklist
-
-- [ ] Commit `.env.example` only (not `.env`)
-- [ ] Include `data/f12.pkl` and `inference/model/*.pkl` (~7 MB total)
-- [ ] Confirm large files ignored: `*.xlsx`, `inference/test/data/*.pkl`, `data/processing/`
-- [ ] `func start` → health shows `"model_initialized": true`
 
 ---
 
@@ -88,8 +80,8 @@ This notebook is the complete end-to-end pipeline for classifying rider gait fro
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
-│                      INPUT DATA (local / cloud)                       │
-│           f12.pkl  ←  data/f12.pkl (local) or datastore URI         │
+│                      INPUT DATA (local / cloud)                     │
+│           f12.pkl  ←  data/<>.pkl (local) or datastore URI          │
 │    12 raw signals: Pelvis/T8 Quaternion (q0-q3),                    │
 │                    Angular Velocity (y-axis),                       │
 │                    Free Acceleration (z-axis)                       │
