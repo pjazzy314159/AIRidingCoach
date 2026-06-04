@@ -1,0 +1,41 @@
+# --- Secrets & local Azure ---
+.env
+.env.*
+!.env.example
+config.json
+inference/local.settings.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Azure emulator / IDE ---
+.azurite/
+.idea/
+.vscode/
+.cursor/
+
+# --- OS ---
+Thumbs.db
+.DS_Store
+
+# --- Large or local-only data ---
+raw_data/
+*.xlsx
+inference/test/data/*.pkl
+data/processing/
+
+# --- Regenerated artifacts ---
+outputs/
+artifacts/
+*.png
+
+# --- Legacy layout ---
+api/
+notebook/version_3
+notebook/version_2
+docs/
+note.md
